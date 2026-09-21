@@ -3,9 +3,9 @@
 
 **Master Index version: v3.0**
 
-Project Athenaeum started as a place to document hands-on cybersecurity and IT labs.
+Project Athenaeum started as a place to document hands-on cybersecurity and IT labs. It is now complete and published through **Lab 29 — Technician Portal MVP**.
 
-It has grown into something much more interesting.
+It grew into something much more interesting: a historical proof-of-work record of the learning, validation, and engineering journey that led into Business Guardian.
 
 What began with VirtualBox, Linux, Windows administration, networking, and basic security testing has progressed into endpoint monitoring, Wazuh alert collection, Python-based security tooling, structured alert records, traceability, deterministic cybersecurity triage, and policy-controlled authorization.
 
@@ -33,7 +33,7 @@ Require Approval When Necessary
 Determine Whether Action Is Allowed
 ```
 
-Every major step is built, tested, documented, and preserved before the next layer is added.
+Every major step was built, tested, documented, and preserved before the next layer was added.
 
 **Nothing gets built twice.**
 
@@ -65,9 +65,9 @@ Only sanitized, portfolio-appropriate material is published here.
 
 ---
 
-## Current Focus
+## Focus Areas Demonstrated
 
-The project currently sits at the intersection of security operations, software development, and practical defensive cybersecurity.
+The completed project sits at the intersection of security operations, software development, and practical defensive cybersecurity.
 
 Current areas include:
 
@@ -880,6 +880,8 @@ Labs 01–28 status: Completed and published
 
 Lab 29 status: Completed and published
 
+Lab 29 is the latest public numbered lab milestone. The numbered Business Guardian lab sequence is complete and will not continue by default as Labs 30, 31, 32, and beyond.
+
 The technical progression now looks like this:
 
 ```text
@@ -985,6 +987,8 @@ Current sanitized product progress includes:
 - A production-oriented, read-only **Microsoft 365 / Entra** integration foundation that has been synthetically validated
 - Continued preparation for integrations such as Microsoft Defender, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
 
+The approved and frozen **Post-Lab-27 Architecture Checkpoint** remains an important historical design milestone. Later private work has formalized and extended the vendor-neutral product architecture while preserving its evidence, authority, isolation, verification, recovery, and audit boundaries.
+
 These descriptions mark architecture and product foundations, not broad production deployment. The public status language remains deliberate:
 
 - **LAB-PROVEN** — demonstrated within a documented Project Athenaeum lab
@@ -993,89 +997,51 @@ These descriptions mark architecture and product foundations, not broad producti
 - **PRODUCTION-ORIENTED** — designed for production constraints but not claimed as production-validated
 - **LIVE / PRODUCTION-VALIDATED** — used only when that level of validation has actually occurred
 
-AI remains advisory on both sides of the product. Customer-facing assistance can explain security conditions, uncertainty, priorities, and available help in plain language. Technician-facing assistance can summarize evidence, support correlation, suggest the next evidence to review, and provide technical explanations. Deterministic Business Guardian logic retains authority; consequential action still requires authorized human or policy approval, and independent verification remains separate from execution.
+Customer-side and technician-side AI advisory hooks are implemented as product foundations. A production AI provider is not yet active, and governed learning AI remains future work. AI remains advisory: deterministic Business Guardian logic retains authority; consequential action still requires authorized human or policy approval, and independent verification remains separate from execution.
+
+The current product lifecycle is:
+
+```text
+Discover
+  → Observe
+  → Normalize
+  → Triage
+  → Investigate
+  → Correlate
+  → Explain
+  → Recommend
+  → Authorize
+  → Act
+  → Verify
+  → Recover
+  → Report
+  → Learn
+```
 
 This public repository does not contain the private implementation, proprietary schemas, prompt design, production policy logic, credentials, customer information, or integration internals.
 
 ---
 
-# Next Project Phase
+# From Labs to Product Engineering
 
-The project has now reached an important boundary.
+Project Athenaeum began with documentation discipline, IT fundamentals, networking, Linux and Windows administration, security testing, Wazuh monitoring, alert review, and Python security tooling. Across 29 labs, it progressed into normalized security records, traceability, deterministic triage, investigation, policy and approval, controlled execution, independent verification, rollback and recovery, incident reporting, customer and technician experiences, and vendor-neutral product architecture.
 
-Lab 15 asked:
+Those labs demonstrate more than a list of completed exercises. Together, they show a repeatable way to define boundaries, preserve evidence, test failure behavior, separate recommendation from authority, validate outcomes independently, and extend a trusted baseline without rebuilding it.
 
-**How do I preserve the alert?**
+The numbered lab phase is complete because ongoing Business Guardian development has matured beyond a lab-by-lab learning structure. Continuing indefinitely as Lab 30, Lab 31, Lab 32, and so on would no longer describe the work accurately. Private development now follows **product engineering phases**, **integration milestones**, and **validation checkpoints**.
 
-Lab 16 asked:
+Project Athenaeum will remain public as the completed historical learning and proof path. It will be maintained for link corrections, minor factual corrections, navigation, portfolio references, and historical integrity. It is not the main repository for ongoing Business Guardian product engineering, and it is not being placed into GitHub's archived/read-only state.
 
-**Where should it go next?**
+Business Guardian continues privately. Meaningful future progress can still be shared publicly as sanitized, public-safe product milestones—for example, live Microsoft read validation, Defender integration, cross-source correlation, production AI advisory, governed learning workflows, pilot readiness, a production-oriented typed remediation milestone, or major connector support. These are possible future milestone topics, not claims of completion or delivery commitments.
 
-Lab 17 asked:
+The public repository strategy is intentionally separated:
 
-**Is the proposed response actually allowed?**
+- **GitHub profile** — the front door and navigation point
+- **Project Athenaeum** — the completed historical portfolio and validation journey
+- **Private Business Guardian repository** — active product engineering
+- **Future public repositories** — purpose-built standalone projects or sanitized product milestone showcases when there is meaningful public-safe work to share
 
-Lab 18 asked:
-
-**Can live lab evidence travel through the complete detection and investigation path without losing traceability or crossing into action?**
-
-Lab 19 asked:
-
-**What must be proven before an eligible, approved security response may execute, and what evidence is required before any condition may be marked resolved?**
-
-Lab 22 crossed the live-action boundary once, under explicit human approval, on an authorized isolated endpoint. It established a safe minimum for controlled execution; it did not establish autonomous remediation.
-
-Lab 23 asked:
-
-**How should a small-business operator safely understand, investigate, approve, monitor, and verify Business Guardian security workflows through a clear graphical interface?**
-
-Lab 24 completed the browser-based customer dashboard MVP from the reviewed Lab 23 design baseline without inventing unsupported endpoint or remediation capability.
-
-Lab 25 asked:
-
-**What must Business Guardian prove before a proposed defensive action becomes executable?**
-
-Lab 26 completed the first dashboard-controlled defensive action defined by the Lab 25 entry gate. It intentionally proved one tightly controlled capability and did not establish broad or autonomous remediation.
-
-Lab 27 completed the incident-reporting and Resolution Record layer without allowing reports to rewrite authoritative evidence or trigger closure.
-
-Lab 28 completed the Technician Portal requirements and UX design. Lab 29 implemented and validated that frozen direction as the Technician Portal MVP.
-
-The post-Lab-27 Architecture Checkpoint is complete, approved, and frozen. It established the high-level architecture used by the Technician Portal design and the vendor-neutral product direction summarized above.
-
-Lab 30 has not started and is not published by this task.
-
-Conceptually:
-
-```text
-Alert
-  ↓
-Normalize / Validate
-  ↓
-Record / Trace
-  ↓
-Triage
-  ↓
-Investigate when needed
-  ↓
-Policy / Approval
-  ↓
-Controlled Defensive Action
-  ↓
-Verify the Result
-  ↓
-Audit / Outcome
-```
-
-Future work must reuse the validated Labs 19–22 controls, preserve the public/private boundary, and avoid duplicating private Business Guardian work.
-
-Whatever comes next must preserve the same rule:
-
-> **Nothing is resolved until the result is verified.**
-
-And:
-
-**Nothing gets built twice.**
+No future repository name or delivery date is implied here. The same rules continue to apply: **Nothing gets built twice**, and **nothing is resolved until the result is verified**.
 
 ---
 
@@ -1106,7 +1072,7 @@ That means:
 
 # Public vs. Private Development
 
-Project Athenaeum is the public proof-of-work repository.
+Project Athenaeum is the completed public proof-of-work repository and historical validation artifact.
 
 It may contain:
 
@@ -1121,7 +1087,7 @@ It may contain:
 - Technical lessons
 - Professional-development progress
 
-The private Business Guardian repository contains product-level development such as:
+The private Business Guardian repository remains the active home for product-level development such as:
 
 - Security-platform connectors
 - Production triage logic
@@ -1142,7 +1108,7 @@ The private Business Guardian repository contains product-level development such
 - Proprietary architecture
 - Commercial material
 
-The goal is to show meaningful technical progress publicly without publishing enough proprietary implementation detail to reproduce the commercial product.
+Future public-safe milestones may appear in separate, purpose-built repositories. The goal is to show meaningful technical progress publicly without publishing enough proprietary implementation detail to reproduce the commercial product.
 
 ---
 
@@ -1216,7 +1182,7 @@ All cybersecurity exercises are performed using personally owned or authorized s
 
 # Education and Development
 
-- Bachelor of Science in Cybersecurity with a concentration in Project Management Fundamentals — academic requirements completed, degree conferral expected September 2026
+- Bachelor of Science in Cybersecurity with a concentration in Project Management Fundamentals — completed 2026
 - InfoSec Labs Pre-Security Fundamentals Certificate
 - InfoSec Labs Alert Investigation Specialist training
 - CompTIA Security+ preparation
@@ -1230,8 +1196,12 @@ My immediate goal is to move into an IT support, SOC analyst, cybersecurity supp
 
 Longer term, I want to take on deeper security and systems responsibilities while continuing to build practical cybersecurity tooling and automation.
 
-Project Athenaeum is also helping me explore a larger goal: building cybersecurity technology that can help smaller organizations understand what is happening in their environment, investigate security conditions, determine what responses are permitted, and eventually perform supported defensive actions when policy and authorization allow.
+Project Athenaeum also helped me develop a larger goal: building cybersecurity technology that can help smaller organizations understand what is happening in their environment, investigate security conditions, determine what responses are permitted, and eventually perform supported defensive actions when policy and authorization allow.
 
 The system should not simply say that something was fixed.
 
 It should be able to prove it.
+
+---
+
+Project Athenaeum started as a way to prove I could build and document the fundamentals. It evolved into a structured engineering journey that taught me how to investigate, validate, authorize, execute, verify, recover, and preserve security outcomes. The numbered lab phase is complete. The work continues.
