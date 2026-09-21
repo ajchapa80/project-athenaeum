@@ -1,7 +1,7 @@
 # Project Athenaeum
 ## Building Cybersecurity Skills Into a Working Security Platform
 
-**Master Index version: v2.9**
+**Master Index version: v3.0**
 
 Project Athenaeum started as a place to document hands-on cybersecurity and IT labs.
 
@@ -95,6 +95,10 @@ Current areas include:
 - Human-controlled consequential security decisions
 - Operator-facing security workflow design
 - Progressive disclosure and independent-verification UX
+- Vendor-neutral connector, observer, adapter, and independent-verifier architecture
+- Separate customer-safe and technician-safe AI advisory experiences
+- Customer-facing Initial Security Assessment composition
+- Production-oriented, read-only Microsoft 365 / Entra integration foundations
 
 ---
 
@@ -968,6 +972,33 @@ Each layer extends the previous validated baseline instead of replacing it.
 
 ---
 
+# Business Guardian Evolution
+
+Project Athenaeum remains the public learning and proof path behind **Business Guardian**, the private product evolution of this work.
+
+The product direction is vendor-neutral. Wazuh remains a useful development and security-data integration, and Hyper-V remains part of the authorized validation environment, but neither defines the full platform architecture. Business Guardian separates high-level integration responsibilities across **Connectors**, **Observers**, **Adapters**, and **Independent Verifiers** so that future systems can be added without rebuilding the core investigation, authorization, verification, recovery, audit, and incident-lifecycle foundations.
+
+Current sanitized product progress includes:
+
+- A customer-facing **Initial Security Assessment** composition
+- Separate customer-safe and technician-safe AI advisory hooks
+- A production-oriented, read-only **Microsoft 365 / Entra** integration foundation that has been synthetically validated
+- Continued preparation for integrations such as Microsoft Defender, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
+
+These descriptions mark architecture and product foundations, not broad production deployment. The public status language remains deliberate:
+
+- **LAB-PROVEN** — demonstrated within a documented Project Athenaeum lab
+- **SYNTHETICALLY VALIDATED** — exercised with controlled non-production evidence
+- **PRODUCT FOUNDATION** — implemented as a reusable private product capability
+- **PRODUCTION-ORIENTED** — designed for production constraints but not claimed as production-validated
+- **LIVE / PRODUCTION-VALIDATED** — used only when that level of validation has actually occurred
+
+AI remains advisory on both sides of the product. Customer-facing assistance can explain security conditions, uncertainty, priorities, and available help in plain language. Technician-facing assistance can summarize evidence, support correlation, suggest the next evidence to review, and provide technical explanations. Deterministic Business Guardian logic retains authority; consequential action still requires authorized human or policy approval, and independent verification remains separate from execution.
+
+This public repository does not contain the private implementation, proprietary schemas, prompt design, production policy logic, credentials, customer information, or integration internals.
+
+---
+
 # Next Project Phase
 
 The project has now reached an important boundary.
@@ -1010,7 +1041,7 @@ Lab 27 completed the incident-reporting and Resolution Record layer without allo
 
 Lab 28 completed the Technician Portal requirements and UX design. Lab 29 implemented and validated that frozen direction as the Technician Portal MVP.
 
-The post-Lab-27 Architecture Checkpoint is complete, approved, and frozen. It established the high-level architecture used by the Technician Portal design.
+The post-Lab-27 Architecture Checkpoint is complete, approved, and frozen. It established the high-level architecture used by the Technician Portal design and the vendor-neutral product direction summarized above.
 
 Lab 30 has not started and is not published by this task.
 
@@ -1117,11 +1148,13 @@ The goal is to show meaningful technical progress publicly without publishing en
 
 # Home Lab
 
-My current lab infrastructure includes:
+Project Athenaeum's historical labs used VirtualBox, while later authorized Business Guardian validation established Hyper-V as the current virtualization standard. The retained VirtualBox material documents the learning path rather than the universal product architecture.
+
+The lab environment has included:
 
 - Windows 11 host computer
-- Oracle VirtualBox
-- Microsoft Hyper-V for the validated three-VM Lab 18 environment
+- Oracle VirtualBox for the historical foundation labs
+- Microsoft Hyper-V for later authorized isolated validation
 - Kali Linux security workstation
 - Ubuntu Linux practice virtual machine
 - Metasploitable 2 vulnerable target
