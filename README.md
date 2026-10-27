@@ -102,6 +102,26 @@ Current areas include:
 
 ---
 
+## Selected Engineering Milestones
+
+**Documented milestone cutoff: October 25, 2026**
+
+These accomplishments come from separate stages of development. They do not imply that every capability was tested together in the installed release.
+
+- **End-to-end security evidence:** Validated two repeatable Windows → Wazuh → Business Guardian investigation runs that preserved source traceability and stopped at human review without remediation. [Lab 18](lab-18-controlled-adversary-simulation-end-to-end-detection-validation/README.md)
+- **A real, controlled firewall change:** Disabled one exact pre-existing Windows Firewall allow rule on an authorized isolated test workstation, independently verified the Disabled state, then separately approved and independently verified its restoration to Enabled. Exactly one forward dispatch and one rollback dispatch occurred, with no automatic closure or retry. [Lab 26](lab-26-first-dashboard-controlled-defensive-action/README.md) The earlier [Lab 22](lab-22-first-controlled-live-defensive-action-independent-verification/README.md) first-live-action milestone used manual teardown, not product rollback.
+- **Customer and technician workspaces:** Built integrated interfaces with server-enforced organization boundaries, investigation workflows, structured advisory views, and human-governed response controls. [Customer Dashboard](lab-24-business-guardian-customer-dashboard-mvp/README.md) · [Technician Portal](lab-29-technician-portal-mvp/README.md)
+- **Trustworthy reporting and durable history:** Implemented evidence-backed incident reports, immutable Resolution Records, restart-persistent workflow state, and development-stage controlled backup and isolated restore. Reporting does not automatically close incidents. [Lab 27](lab-27-incident-reporting-and-resolution-records/README.md) · [Lab 24](lab-24-business-guardian-customer-dashboard-mvp/README.md)
+- **Assessment and Microsoft integration:** Built evidence-backed security assessments and completed controlled-live validation of the read-only Microsoft 365 / Entra connector scope in a non-production tenant. Licensing-related visibility limits and unavailable evidence remained explicit; this was not production validation.
+- **Windows endpoint evidence:** Validated bounded live Windows/Defender observation and customer-facing coverage reporting. Partial first-run visibility remained distinct from complete history, recurring monitoring, or a clean endpoint.
+- **Installation and update delivery:** Successfully installed and updated Business Guardian in an isolated development VM, verified installed files against accepted releases, and preserved protected state and configuration during the update.
+
+The installation/update checkpoint left the service stopped and disabled. It did not establish successful runtime activation of that installation, customer deployment, or production readiness. Earlier lab action and service observations remain separate historical evidence. AI remains advisory, and no unrestricted remediation authority is claimed.
+
+Project Athenaeum remains complete through Lab 29. Later product implementation and detailed operational evidence remain private.
+
+---
+
 # Completed Labs
 
 ## Foundation
@@ -984,8 +1004,9 @@ Current sanitized product progress includes:
 
 - A customer-facing **Initial Security Assessment** composition
 - Separate customer-safe and technician-safe AI advisory hooks
-- A production-oriented, read-only **Microsoft 365 / Entra** integration foundation that has been synthetically validated
-- Continued preparation for integrations such as Microsoft Defender, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
+- A read-only **Microsoft 365 / Entra** connector foundation with synthetic tests and controlled-live validation of its bounded scope in a non-production tenant; licensing-related visibility limits remain explicit, and production readiness is not established
+- Bounded live **Windows/Defender** observation and customer coverage reporting, with partial first-run visibility distinguished from complete history or recurring monitoring
+- Continued preparation for broader integrations such as additional Defender capabilities, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
 
 The approved and frozen **Post-Lab-27 Architecture Checkpoint** remains an important historical design milestone. Later private work has formalized and extended the vendor-neutral product architecture while preserving its evidence, authority, isolation, verification, recovery, and audit boundaries.
 
@@ -995,7 +1016,8 @@ These descriptions mark architecture and product foundations, not broad producti
 - **SYNTHETICALLY VALIDATED** — exercised with controlled non-production evidence
 - **PRODUCT FOUNDATION** — implemented as a reusable private product capability
 - **PRODUCTION-ORIENTED** — designed for production constraints but not claimed as production-validated
-- **LIVE / PRODUCTION-VALIDATED** — used only when that level of validation has actually occurred
+- **CONTROLLED-LIVE VALIDATED** — exercised only within the stated authorized non-production scope and evidence limits
+- **PRODUCTION-VALIDATED** — not established by the controlled development and lab milestones summarized here
 
 Customer-side and technician-side AI advisory hooks are implemented as product foundations. A production AI provider is not yet active, and governed learning AI remains future work. AI remains advisory: deterministic Business Guardian logic retains authority; consequential action still requires authorized human or policy approval, and independent verification remains separate from execution.
 
@@ -1032,7 +1054,7 @@ The numbered lab phase is complete because ongoing Business Guardian development
 
 Project Athenaeum will remain public as the completed historical learning and proof path. It will be maintained for link corrections, minor factual corrections, navigation, portfolio references, and historical integrity. It is not the main repository for ongoing Business Guardian product engineering, and it is not being placed into GitHub's archived/read-only state.
 
-Business Guardian continues privately. Meaningful future progress can still be shared publicly as sanitized, public-safe product milestones—for example, live Microsoft read validation, Defender integration, cross-source correlation, production AI advisory, governed learning workflows, pilot readiness, a production-oriented typed remediation milestone, or major connector support. These are possible future milestone topics, not claims of completion or delivery commitments.
+Business Guardian continues privately. Meaningful future progress can still be shared publicly as sanitized, public-safe product milestones—for example, broader Microsoft or Defender coverage, cross-source correlation, production AI advisory, governed learning workflows, pilot readiness, a production-oriented typed remediation milestone, or major connector support. These are possible future milestone topics, not claims of completion or delivery commitments.
 
 The public repository strategy is intentionally separated:
 
