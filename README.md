@@ -896,7 +896,7 @@ PASS — TECHNICIAN PORTAL MVP IMPLEMENTED, INTEGRATED, AND VALIDATED
 
 This section follows the completed Lab 01–29 series and is separate from Business Guardian product work.
 
-- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — **In progress.** The source VM is prepared; Clonezilla capture and recovery verification are pending.
+- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — **Complete.** Captured and verified a Windows 11 disk image, restored it to a blank disk, and confirmed boot, sign-in, and file integrity.
 
 ---
 
