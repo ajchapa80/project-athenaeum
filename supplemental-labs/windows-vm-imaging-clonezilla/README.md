@@ -1,6 +1,6 @@
 # Windows 11 VM Imaging and Recovery with Clonezilla
 
-**Supplemental IT support lab · Status: Planned; not yet executed.**
+**Supplemental IT support lab · Status: In progress; source VM prepared. Capture and restore pending.**
 
 ## Scenario
 
@@ -17,6 +17,16 @@ Use personally controlled lab VMs, with synthetic data and networking disconnect
 | Restore target | Blank virtual disk, at least as large as the source | The only disk allowed to be overwritten. Attach it to a separate restore VM. |
 
 Values are examples. Check free space on the host as well as the virtual repository. Keep a written disk map and identify each disk by role, capacity and partition layout; Linux device names may change between boots.
+
+## Setup screenshots
+
+**1. Baseline selected for cloning.** The original A+ troubleshooting VM is powered off. The clean baseline is the source for an independent copy; the original VM is not the restore target.
+
+![VirtualBox Snapshots view showing the powered-off A+ VM and its clean baseline](evidence/01-clean-source-baseline.png)
+
+**2. Source clone storage.** The separate clone has its own virtual disk on a SATA controller and an empty optical drive ready for the Clonezilla ISO. No Clonezilla image or restored disk is shown here.
+
+![Storage settings of the separate Windows 11 Clonezilla source VM](evidence/02-isolated-clone-storage-layout.png)
 
 ## Capture and verify
 

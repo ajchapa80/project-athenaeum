@@ -892,6 +892,14 @@ PASS — TECHNICIAN PORTAL MVP IMPLEMENTED, INTEGRATED, AND VALIDATED
 
 ---
 
+# Supplemental IT Support Labs
+
+This section follows the completed Lab 01–29 series and is separate from Business Guardian product work.
+
+- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — **In progress.** The source VM is prepared; Clonezilla capture and recovery verification are pending.
+
+---
+
 # Where Project Athenaeum Stands Today
 
 Project Athenaeum is complete and published through **Lab 29 — Technician Portal MVP**.
@@ -1064,14 +1072,6 @@ The public repository strategy is intentionally separated:
 - **Future public repositories** — purpose-built standalone projects or sanitized product milestone showcases when there is meaningful public-safe work to share
 
 No future repository name or delivery date is implied here. The same rules continue to apply: **Nothing gets built twice**, and **nothing is resolved until the result is verified**.
-
----
-
-# Supplemental IT Support Labs
-
-These practice labs sit outside the completed Lab 01–29 series. Results are added only after verification.
-
-- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — planned; capture, restore, and verify a Windows VM on a blank virtual disk.
 
 ---
 
