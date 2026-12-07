@@ -1067,6 +1067,14 @@ No future repository name or delivery date is implied here. The same rules conti
 
 ---
 
+# Supplemental IT Support Labs
+
+These practice labs sit outside the completed Lab 01–29 series. Results are added only after verification.
+
+- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — planned; capture, restore, and verify a Windows VM on a blank virtual disk.
+
+---
+
 # How I Build
 
 Project Athenaeum follows a simple development cycle:
