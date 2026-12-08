@@ -180,6 +180,16 @@ The lab covered host discovery, service and version detection, targeted port sca
 
 ---
 
+### [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md)
+
+Lab 06 showed me how to tell what was reachable on a network. Before getting into the Business Guardian story, there’s a different kind of question worth asking: **If a Windows workstation lost its drive, could I get it back?**
+
+I took a clean copy of my A+ troubleshooting VM, captured the Windows disk with Clonezilla, and restored it to a blank disk in a separate VM. Then I disconnected the backup disk and booted Windows from the restored drive. The real payoff was seeing the test file back on the desktop and watching PowerShell return the exact same SHA-256 hash.
+
+This was a separate recovery exercise. Lab 07 is where I started building the isolated small-business environment that became Business Guardian.
+
+---
+
 # Building the Business Guardian Lab
 
 ### [Lab 07: BusinessGuardianLab Network Setup](https://github.com/ajchapa80/project-athenaeum/blob/main/lab-07-businessguardianlab-network-setup/README.md)
@@ -889,14 +899,6 @@ Validation milestone:
 
 Overall result:
 PASS — TECHNICIAN PORTAL MVP IMPLEMENTED, INTEGRATED, AND VALIDATED
-
----
-
-# Supplemental IT Support Labs
-
-This section follows the completed Lab 01–29 series and is separate from Business Guardian product work.
-
-- [Windows 11 VM Imaging and Recovery with Clonezilla](supplemental-labs/windows-vm-imaging-clonezilla/README.md) — **Complete.** Captured and verified a Windows 11 disk image, restored it to a blank disk, and confirmed boot, sign-in, and file integrity.
 
 ---
 
