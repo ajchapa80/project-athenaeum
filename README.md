@@ -1018,6 +1018,16 @@ Current sanitized product progress includes:
 - Bounded live **Windows/Defender** observation and customer coverage reporting, with partial first-run visibility distinguished from complete history or recurring monitoring
 - Continued preparation for broader integrations such as additional Defender capabilities, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
 
+## After Lab 29: From the portal to a Windows installer
+
+Lab 29 showed what a technician could do in the portal. The next question I worked on was what it takes to get Business Guardian onto a clean Windows PC and be able to trust the result.
+
+- **I brought the saved-report workflow into the reviewed build.** The report history, viewer, and print flow passed focused offline checks. The workflow stays off by default; that testing did not enable it for customers.
+- **I built a fresh-install Windows MSI for review.** The Windows service host compiled and linked, and an automated package check matched all 430 packaged files to the expected paths and hashes. The test MSI still blocks installation. The package check proved what was inside it, not what happens when a customer runs it.
+- **I tested what happens when setup is interrupted.** The automated checks covered cases such as missing installation records and changed state. They verified that setup stops and preserves what it found rather than cleaning up files it cannot safely identify. These were simulated checks, not a live rollback.
+
+The next proof point for this candidate is a clean Windows install, followed by service startup and a live rollback test. The numbered Athenaeum labs still end at Lab 29; these are milestones from the private product work that followed.
+
 The approved and frozen **Post-Lab-27 Architecture Checkpoint** remains an important historical design milestone. Later private work has formalized and extended the vendor-neutral product architecture while preserving its evidence, authority, isolation, verification, recovery, and audit boundaries.
 
 These descriptions mark architecture and product foundations, not broad production deployment. The public status language remains deliberate:
