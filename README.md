@@ -102,24 +102,14 @@ Current areas include:
 
 ---
 
-## Selected Engineering Milestones
+## Highlights from the Numbered Labs
 
-**Documented milestone cutoff: October 25, 2026**
-
-These accomplishments come from separate stages of development. They do not imply that every capability was tested together in the installed release.
+These are selected results from the lab series. For newer product work, see [Business Guardian after Lab 29](#after-lab-29-from-the-portal-to-a-windows-installer).
 
 - **End-to-end security evidence:** Validated two repeatable Windows → Wazuh → Business Guardian investigation runs that preserved source traceability and stopped at human review without remediation. [Lab 18](lab-18-controlled-adversary-simulation-end-to-end-detection-validation/README.md)
 - **A real, controlled firewall change:** Disabled one exact pre-existing Windows Firewall allow rule on an authorized isolated test workstation, independently verified the Disabled state, then separately approved and independently verified its restoration to Enabled. Exactly one forward dispatch and one rollback dispatch occurred, with no automatic closure or retry. [Lab 26](lab-26-first-dashboard-controlled-defensive-action/README.md) The earlier [Lab 22](lab-22-first-controlled-live-defensive-action-independent-verification/README.md) first-live-action milestone used manual teardown, not product rollback.
 - **Customer and technician workspaces:** Built integrated interfaces with server-enforced organization boundaries, investigation workflows, structured advisory views, and human-governed response controls. [Customer Dashboard](lab-24-business-guardian-customer-dashboard-mvp/README.md) · [Technician Portal](lab-29-technician-portal-mvp/README.md)
 - **Trustworthy reporting and durable history:** Implemented evidence-backed incident reports, immutable Resolution Records, restart-persistent workflow state, and development-stage controlled backup and isolated restore. Reporting does not automatically close incidents. [Lab 27](lab-27-incident-reporting-and-resolution-records/README.md) · [Lab 24](lab-24-business-guardian-customer-dashboard-mvp/README.md)
-- **Assessment and Microsoft integration:** Built evidence-backed security assessments and completed controlled-live validation of the read-only Microsoft 365 / Entra connector scope in a non-production tenant. Licensing-related visibility limits and unavailable evidence remained explicit; this was not production validation.
-- **Windows endpoint evidence:** Validated bounded live Windows/Defender observation and customer-facing coverage reporting. Partial first-run visibility remained distinct from complete history, recurring monitoring, or a clean endpoint.
-- **Installation and update delivery:** Successfully installed and updated Business Guardian in an isolated development VM, verified installed files against accepted releases, and preserved protected state and configuration during the update.
-
-The installation/update checkpoint left the service stopped and disabled. It did not establish successful runtime activation of that installation, customer deployment, or production readiness. Earlier lab action and service observations remain separate historical evidence. AI remains advisory, and no unrestricted remediation authority is claimed.
-
-Project Athenaeum remains complete through Lab 29. Later product implementation and detailed operational evidence remain private.
-
 ---
 
 # Completed Labs
@@ -902,15 +892,25 @@ PASS — TECHNICIAN PORTAL MVP IMPLEMENTED, INTEGRATED, AND VALIDATED
 
 ---
 
+# After Lab 29: From the portal to a Windows installer
+
+Lab 29 showed what a technician could do in the portal. The next question I worked on was what it takes to get Business Guardian onto a clean Windows PC and be able to trust the result.
+
+- **I brought the saved-report workflow into the reviewed build.** The report history, viewer, and print flow passed focused offline checks. The workflow stays off by default; that testing did not enable it for customers.
+- **I built a fresh-install Windows MSI for review.** The Windows service host compiled and linked, and an automated package check matched all 430 packaged files to the expected paths and hashes. The test MSI still blocks installation. The package check proved what was inside it, not what happens when a customer runs it.
+- **I tested what happens when setup is interrupted.** The automated checks covered cases such as missing installation records and changed state. They verified that setup stops and preserves what it found rather than cleaning up files it cannot safely identify. These were simulated checks, not a live rollback.
+
+The next proof point for this candidate is a clean Windows install, followed by service startup and a live rollback test. The numbered Athenaeum labs still end at Lab 29; these are milestones from the private product work that followed.
+
+**Earlier install and update rehearsal.** An older development build was installed and updated in an isolated VM. Its installed files were verified and protected state and settings were preserved. The service was left stopped and disabled. That rehearsal did not validate startup or rollback for the current MSI candidate.
+
+---
+
 # Where Project Athenaeum Stands Today
 
 Project Athenaeum is complete and published through **Lab 29 — Technician Portal MVP**.
 
-Labs 01–28 status: Completed and published
-
-Lab 29 status: Completed and published
-
-Lab 29 is the latest public numbered lab milestone. The numbered Business Guardian lab sequence is complete and will not continue by default as Labs 30, 31, 32, and beyond.
+Lab 29 closes the numbered series. The Clonezilla recovery lab is supplemental, and later Business Guardian milestones cover separate product work.
 
 The technical progression now looks like this:
 
@@ -1018,16 +1018,6 @@ Current sanitized product progress includes:
 - Bounded live **Windows/Defender** observation and customer coverage reporting, with partial first-run visibility distinguished from complete history or recurring monitoring
 - Continued preparation for broader integrations such as additional Defender capabilities, optional Microsoft Sentinel, physical Windows and Windows Server systems, VMware, Linux, firewalls, Wazuh, Hyper-V, and other security or infrastructure platforms
 
-## After Lab 29: From the portal to a Windows installer
-
-Lab 29 showed what a technician could do in the portal. The next question I worked on was what it takes to get Business Guardian onto a clean Windows PC and be able to trust the result.
-
-- **I brought the saved-report workflow into the reviewed build.** The report history, viewer, and print flow passed focused offline checks. The workflow stays off by default; that testing did not enable it for customers.
-- **I built a fresh-install Windows MSI for review.** The Windows service host compiled and linked, and an automated package check matched all 430 packaged files to the expected paths and hashes. The test MSI still blocks installation. The package check proved what was inside it, not what happens when a customer runs it.
-- **I tested what happens when setup is interrupted.** The automated checks covered cases such as missing installation records and changed state. They verified that setup stops and preserves what it found rather than cleaning up files it cannot safely identify. These were simulated checks, not a live rollback.
-
-The next proof point for this candidate is a clean Windows install, followed by service startup and a live rollback test. The numbered Athenaeum labs still end at Lab 29; these are milestones from the private product work that followed.
-
 The approved and frozen **Post-Lab-27 Architecture Checkpoint** remains an important historical design milestone. Later private work has formalized and extended the vendor-neutral product architecture while preserving its evidence, authority, isolation, verification, recovery, and audit boundaries.
 
 These descriptions mark architecture and product foundations, not broad production deployment. The public status language remains deliberate:
@@ -1074,7 +1064,7 @@ The numbered lab phase is complete because ongoing Business Guardian development
 
 Project Athenaeum will remain public as the completed historical learning and proof path. It will be maintained for link corrections, minor factual corrections, navigation, portfolio references, and historical integrity. It is not the main repository for ongoing Business Guardian product engineering, and it is not being placed into GitHub's archived/read-only state.
 
-Business Guardian continues privately. Meaningful future progress can still be shared publicly as sanitized, public-safe product milestones—for example, broader Microsoft or Defender coverage, cross-source correlation, production AI advisory, governed learning workflows, pilot readiness, a production-oriented typed remediation milestone, or major connector support. These are possible future milestone topics, not claims of completion or delivery commitments.
+Business Guardian continues in a private repository. Selected results are summarized here when there’s evidence to share. Possible future capabilities are not listed as achievements.
 
 The public repository strategy is intentionally separated:
 
@@ -1156,12 +1146,12 @@ Future public-safe milestones may appear in separate, purpose-built repositories
 
 # Home Lab
 
-Project Athenaeum's historical labs used VirtualBox, while later authorized Business Guardian validation established Hyper-V as the current virtualization standard. The retained VirtualBox material documents the learning path rather than the universal product architecture.
+I used VirtualBox for the foundation labs and the supplemental Clonezilla recovery exercise. I used Hyper-V for later isolated Business Guardian validation. Those are lab environments, not product platform requirements.
 
 The lab environment has included:
 
 - Windows 11 host computer
-- Oracle VirtualBox for the historical foundation labs
+- Oracle VirtualBox for the foundation labs and Windows imaging
 - Microsoft Hyper-V for later authorized isolated validation
 - Kali Linux security workstation
 - Ubuntu Linux practice virtual machine
@@ -1224,7 +1214,7 @@ All cybersecurity exercises are performed using personally owned or authorized s
 
 # Education and Development
 
-- Bachelor of Science in Cybersecurity with a concentration in Project Management Fundamentals — completed 2026
+- Bachelor of Science in Cybersecurity with a concentration in Project Management, completed 2026
 - InfoSec Labs Pre-Security Fundamentals Certificate
 - InfoSec Labs Alert Investigation Specialist training
 - CompTIA A+: passed Core 1; currently studying for Core 2
