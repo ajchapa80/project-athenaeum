@@ -1217,7 +1217,7 @@ All cybersecurity exercises are performed using personally owned or authorized s
 - Bachelor of Science in Cybersecurity with a concentration in Project Management Fundamentals — completed 2026
 - InfoSec Labs Pre-Security Fundamentals Certificate
 - InfoSec Labs Alert Investigation Specialist training
-- CompTIA Security+ preparation
+- CompTIA A+: passed Core 1; currently studying for Core 2
 - Continued SOC, SIEM, endpoint-monitoring, Python, networking, Windows, Linux, and IT support practice
 
 ---
